@@ -37,11 +37,13 @@ The algorithm which implements the mapping of journal for OSDs goes as below -
 * Map a maximum of 4 rotational disk to a single SSD to be used as journal (as long as enough space is available on SSD)
 * If no more space available with SSD even if maximum no of 4 is not reached move to the next SSD for mapping journals
 * Once done with either of rotational or SSDs list there could below two scenario possible
+
 #### **Case-3A: Few SSDs still left**
 In this scenario for sure all the rotational disks are exhausted and we are left with only SSDs
 * Sort the left out SSDs in descending order of size
 * Follow the logic in case-2 to map journals within SSDs
 * DONE!
+
 #### **Case-3B: Few rotational disks are still left**
 In this scenario for sure we have exhausted the SSDs and left with few rotational disks only
 * Sort the left out rotational disk in descending order of size
