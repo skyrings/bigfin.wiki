@@ -59,11 +59,18 @@ In this scenario for sure we have exhausted the SSDs and left with few rotationa
 ### **Case-5 Expand cluster by adding a new host with set of disks**
 This scenario is pretty simple as new node has come up now and it would fall under case-1, case-2 or case-3
 
-**Few sample examples**
-### **Use Case-1:** An OSD host with 7 rotational disks should result in 3 OSDs
-#### **1-A:** Add a disk to the above host post cluster creation and left out disk above should be used and 1 OSD should be created
-### **Use Case-2:** An OSD host with 6 rotational disks should result in 3 OSDs
-### **Use Case-3:** An OSD host with 10 SSD disks should result in 8 OSDs in total
-### **Use Case-4:** An OSD host with 8 rotational + 1 SSD disks should result in 6 OSDs in total
-### **Use Case-5:** An OSD host with 8 rotational + 2 SSD disks should result in 8 OSDs in total
-### **Use Case-6:** An OSD host with 6 rotational + 5 SSD disks should result in 8 OSDs in total
+# **Few sample examples**
+
+#### **Use Case-1:** An OSD host with 7 rotational disks should result in 3 OSDs
+
+##### **1-A:** Add a disk to the above host post cluster creation and left out disk above should be used and 1 OSD should be created
+
+#### **Use Case-2:** An OSD host with 6 rotational disks should result in 3 OSDs
+
+#### **Use Case-3:** An OSD host with 10 SSD disks should result in 8 OSDs in total
+
+#### **Use Case-4:** An OSD host with 8 rotational + 1 SSD disks should result in 6 OSDs in total
+
+#### **Use Case-5:** An OSD host with 8 rotational + 2 SSD disks should result in 8 OSDs in total
+
+#### **Use Case-6:** An OSD host with 6 rotational + 5 SSD disks should result in 8 OSDs in total
