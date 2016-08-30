@@ -22,3 +22,11 @@ The algorithm which implements the mapping of journal for OSDs goes as below -
 
 [[images/journal_mapping1.png]]
 
+### **Case-2: If all the disks for a host are SSD in nature**
+* Sort the set of disks in descending order of their size
+* Start from the head of the sorted list and map journals from the tails of the list
+* A maximum of 4 disks (provided enough space is available left with the SSD disk based on journal size) should be mapped from head of the list to the same journal disk from tail of the list
+* If no enough space left on the SSD in consideration for journal, move to one before that from tail of the list even if OSD count mapped to this SSD is not reached 4
+* Keep doing this as long as no more disks left from head to be mapped to their journals
+
+[[images/journal_mapping2.png]]
