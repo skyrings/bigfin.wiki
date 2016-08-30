@@ -1,0 +1,1 @@
+Bigfin is the SDS provider Ceph in Skyring. It provides management capabilities for a Ceph cluster through Calamari. Bigfin is run as an RPC service by Skyring and performs all the Ceph specific tasks.
