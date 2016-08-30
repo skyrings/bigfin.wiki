@@ -19,3 +19,6 @@ The algorithm which implements the mapping of journal for OSDs goes as below -
 * For each OSD selected from the head of the list select one journal disk from the tail of the list
 * Keep moving till reach the middle of the list and by this time all the OSDs to be created have got their journal disks assigned
 * In case of odd no of disks, last disk is left out and the same can be utilized as journal while new disk addition to the host at later stage
+
+[[images/journal_mapping1.png]]
+
